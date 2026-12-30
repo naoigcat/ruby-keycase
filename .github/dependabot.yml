@@ -14,15 +14,13 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 3
-      semver-major-days: 7
+      default-days: 7
   - package-ecosystem: docker-compose
     directory: /compose
     schedule:
       interval: weekly
     cooldown:
-      default-days: 3
-      semver-major-days: 7
+      default-days: 7
     ignore:
     - dependency-name: ruby
       update-types:
